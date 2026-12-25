@@ -5,73 +5,75 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Humanity Bridge: free learning, jobs and career help</title>
 <style>
-:root{color-scheme:light;--bg:#fff;--ink:#14324a;--soft:#e8f1f5;--accent:#f2a900;--link:#0a5c8f}
-@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f2231;--ink:#eaf3f8;--soft:#183448;--link:#8fd0ff}}
+:root{color-scheme:light;--bg:#f5f7fa;--card:#fff;--ink:#17253a;--muted:#526075;--line:#dbe2ea;--navy:#0b2a4a;--gold:#f2b134;--link:#0b5cad}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0d1622;--card:#152232;--ink:#edf2f7;--muted:#a9b7c8;--line:#2a3a4e;--link:#8cc4ff}}
 *{box-sizing:border-box}
-body{margin:0;font:17px/1.6 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
-header,section,footer{padding:24px max(18px,calc((100% - 680px)/2))}
-header{background:var(--soft);border-bottom:8px solid var(--accent);border-radius:0 0 50% 50%/0 0 48px 48px;padding-bottom:48px}
-h1{font:700 2.3rem/1.15 Georgia,serif;margin:12px 0}
-h2{font:700 1.4rem Georgia,serif;margin:0 0 8px}
-a{color:var(--link)}
-nav a{display:inline-block;margin:0 14px 6px 0}
-li{margin-bottom:10px}
-.warn{background:var(--soft);border-left:6px solid var(--accent)}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+nav{position:sticky;top:0;background:var(--navy);padding:12px 16px;display:flex;gap:18px;overflow-x:auto;white-space:nowrap}
+nav a{color:#fff;text-decoration:none;font-weight:600}
+header{background:var(--navy);color:#fff;text-align:center;padding:48px 20px 56px;border-bottom:5px solid var(--gold)}
+h1{font-size:2.3rem;margin:0 0 10px;line-height:1.2}
+header p{max-width:520px;margin:0 auto 24px}
+.btn{display:inline-block;background:var(--gold);color:#17253a;padding:12px 22px;border-radius:8px;font-weight:700;text-decoration:none;margin:4px}
+main{max-width:760px;margin:auto;padding:8px 16px}
+section{scroll-margin-top:56px;padding-top:24px}
+h2{font-size:1.35rem;margin:0 0 12px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;text-decoration:none;color:var(--muted)}
+.card b{display:block;color:var(--link);font-size:1.08rem}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+.warn{border-left:6px solid var(--gold)}
+footer{background:var(--navy);color:#dce6f2;padding:28px 20px;margin-top:32px;font-size:.9rem;text-align:center}
 </style>
 </head>
 <body>
+<nav><a href="#courses">Courses</a><a href="#jobs">Jobs</a><a href="#cv">CV &amp; Interview</a><a href="#about">About</a></nav>
 <header>
 <h1>Humanity Bridge</h1>
-<p>A free starting point for learning, career opportunities and trusted support.</p>
-<nav><a href="#courses">Courses</a><a href="#jobs">Jobs</a><a href="#cv">CV and interview</a><a href="#about">About</a></nav>
+<p>Your free starting point for learning, jobs and career growth.</p>
+<a class="btn" href="#courses">Start learning</a>
+<a class="btn" href="#jobs">Find jobs</a>
 </header>
-
+<main>
 <section id="courses">
 <h2>Free online courses</h2>
-<ul>
-<li><a href="https://www.freecodecamp.org">freeCodeCamp</a>: learn coding by practice.</li>
-<li><a href="https://www.khanacademy.org">Khan Academy</a>: maths, science and more.</li>
-<li><a href="https://skillshop.withgoogle.com">Google Skillshop</a>: training on Google tools.</li>
-<li><a href="https://learn.microsoft.com/training">Microsoft Learn</a>: computer and cloud skills.</li>
-<li><a href="https://www.open.edu/openlearn">OpenLearn</a>: short courses from The Open University.</li>
-</ul>
+<a class="card" href="https://www.freecodecamp.org"><b>freeCodeCamp</b>Learn coding by practice.</a>
+<a class="card" href="https://www.khanacademy.org"><b>Khan Academy</b>Maths, science and more.</a>
+<a class="card" href="https://skillshop.withgoogle.com"><b>Google Skillshop</b>Training on Google tools.</a>
+<a class="card" href="https://learn.microsoft.com/training"><b>Microsoft Learn</b>Computer and cloud skills.</a>
+<a class="card" href="https://www.open.edu/openlearn"><b>OpenLearn</b>Short courses from The Open University.</a>
 </section>
-
 <section id="jobs">
 <h2>Jobs, internships and remote work</h2>
-<ul>
-<li><a href="https://www.njp.gov.pk">National Job Portal</a>: government jobs in Pakistan.</li>
-<li><a href="https://www.linkedin.com/jobs">LinkedIn Jobs</a>: jobs in many countries.</li>
-<li><a https://www.un.org/en/node/177723
-<li><a href="https://remoteok.com">Remote OK</a>: remote jobs.</li>
-<li><a href="https://weworkremotely.com">We Work Remotely</a>: remote jobs.</li>
-</ul>
+<a class="card" href="https://www.njp.gov.pk"><b>National Jobs Portal</b>Government jobs in Pakistan.</a>
+<a class="card" href="https://www.linkedin.com/jobs"><b>LinkedIn Jobs</b>Jobs in many countries. Sign in may be needed.</a>
+<a class="card" href="https://www.un.org/en/node/177723"><b>UN Careers</b>United Nations jobs and internships.</a>
+<a class="card" href="https://remoteok.com"><b>Remote OK</b>Remote jobs. Some are limited to certain countries.</a>
+<a class="card" href="https://weworkremotely.com"><b>We Work Remotely</b>Remote jobs.</a>
 </section>
-
-<section class="warn">
+<section class="box warn">
 <h2>Stay safe from job scams</h2>
 <p>Do not pay anyone to get a job. Never share your OTP, password or bank PIN. Check the employer's official website before you apply.</p>
 </section>
-
 <section id="cv">
 <h2>CV and interview help</h2>
+<div class="box">
 <ul>
 <li>Keep your CV to one or two pages.</li>
 <li>Put your skills and recent work first.</li>
 <li>Read about the employer before the interview.</li>
 <li>Practise a one-minute introduction.</li>
 </ul>
+</div>
 </section>
-
 <section id="about">
 <h2>About us</h2>
 <p>Humanity Bridge helps people find free learning and work opportunities. We are a new project.</p>
 </section>
-
+</main>
 <footer>
-<p><strong>Disclaimer:</strong> We are not an employer or a recruiter, and we are not connected to the websites listed. Terms and prices can change, so check each official site. Some sites may offer paid options.</p>
-<p><strong
-     >Privacy:</strong> This page has no forms or analytics. The hosting service and linked websites may collect data under their own policies.</p>
+<p><b>Disclaimer:</b> We are not an employer or a recruiter, and we are not connected to the websites listed. Terms and prices can change, so check each official site.</p>
+<p><b>Privacy:</b> This page has no forms or analytics. The hosting service and linked websites may collect data under their own policies.</p>
 </footer>
 </body>
-</html>/html
+</html>
